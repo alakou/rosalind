@@ -5,8 +5,7 @@ FILENAME = Path("../rosalind.txt")
 
 def counting_dna(s: str):
     nucleotides = {}
-    nucleotides_list = [n for n in s]
-    for n in nucleotides_list:
+    for n in s:
         nucleotides[n] = nucleotides.get(n, 0) + 1
     return " ".join(str(nucleotides[v]) for v in sorted(nucleotides))
 
